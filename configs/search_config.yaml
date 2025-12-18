@@ -1,0 +1,32 @@
+model:
+  name: resnet18_cifar
+  num_classes: 10
+  num_layers: 18
+
+dataset:
+  name: cifar10
+  train_size: 50000
+  num_classes: 10
+  data_dir: ./data
+
+training:
+  batch_size: 128
+  lr: 0.1
+  momentum: 0.9
+  weight_decay: 0.0005
+  epochs: 5
+  total_steps: 1955
+
+privacy:
+  epsilon: 4.0
+  delta: 0.00001
+
+search:
+  n_trials: 100
+  early_stop_steps: 100
+  uniform_layers: true
+  metric_weights:
+    gas: 1.0
+    snr: 0.5
+    loss_slope: 2.0
+    loss_var: -1.0

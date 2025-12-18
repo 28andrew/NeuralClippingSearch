@@ -1,0 +1,19 @@
+name: neural_clipping
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch>=2.0
+  - torchvision
+  - numpy
+  - scipy
+  - matplotlib
+  - pyyaml
+  - tqdm
+  - pandas
+  - pip
+  - pip:
+    - optuna>=3.0
+    - opacus>=1.0
